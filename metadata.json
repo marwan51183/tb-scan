@@ -1,0 +1,6 @@
+{
+  "name": "TB Scan",
+  "description": "Smart respiratory health initial screening app using cough audio analysis and clinical symptoms questionnaire with bilingual Arabic/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

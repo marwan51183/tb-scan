@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TB Scan</string>
+    <string name="notification_channel_name">تذكيرات المتابعة والأدوية</string>
+    <string name="notification_channel_desc">إشعارات مواعيد إعادة فحص الكحة والأدوية وزيارة الطبيب</string>
+    <string name="notification_default_rescreen">حان موعد إعادة فحص الكحة لمتابعة حالتك التنفسية.</string>
+    <string name="notification_default_medication">تذكير بموعد جرعة الدواء المحددة لك.</string>
+    <string name="notification_default_doctor">تذكير بموعد زيارة طبيب الأمراض الصدرية.</string>
+</resources>
